@@ -1,4 +1,4 @@
-# Proyek Kartu Profil — Pertemuan 9–12 (Tema Spider-Man UI)
+# Proyek Kartu Profil — Pertemuan 9–12 
 
 Aplikasi Android **Kartu Profil** (`com.example.belajarmobile`) yang dikembangkan menggunakan **Kotlin**, **XML Layout**, **Material Design Components**, dan **Android Studio** berbasis **Gradle**. Pada pengembangan Pertemuan 9 hingga 12, proyek ini dilengkapi dengan tampilan visual *Glassmorphic Card* bertema **Spider-Man**, penyimpanan data lokal persisten (**SharedPreferences** dan **Database Room**), pemrosesan data asinkron berbasis **Kotlin Coroutines** (`suspend fun`, `lifecycleScope`, `withContext`) untuk **REST API** (**Retrofit** + **Gson** + **RecyclerView**), serta eksplorasi **Fitur Perangkat HP** (**Kamera Bawaan**, **Lokasi GPS**, dan **Notifikasi Lokal**).
 
