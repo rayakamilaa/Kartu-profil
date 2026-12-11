@@ -196,6 +196,17 @@
                         app:backgroundTint="@color/accent_blue" />
                 </LinearLayout>
 
+                <!-- Tombol Fitur Perangkat (Pertemuan 12) -->
+                <Button
+                    android:id="@+id/btnFiturPerangkat"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="10dp"
+                    android:text="Fitur Perangkat (P12)"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    app:backgroundTint="@color/primary" />
+
                 <!-- Teks Status -->
                 <TextView
                     android:id="@+id/tvStatus"

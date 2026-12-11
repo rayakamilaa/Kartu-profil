@@ -43,10 +43,17 @@ class MainActivity : AppCompatActivity() {
         val btnHapusSimpan = findViewById<Button>(R.id.btnHapusSimpan)
         val tvStatus = findViewById<TextView>(R.id.tvStatus)
         val btnLihatPengguna = findViewById<Button>(R.id.btnLihatPengguna)
+        val btnFiturPerangkat = findViewById<Button>(R.id.btnFiturPerangkat)
 
         // Pertemuan 10 — Latihan 6: tombol untuk membuka daftar pengguna dari API
         btnLihatPengguna.setOnClickListener {
             val intent = Intent(this, UserListActivity::class.java)
+            startActivity(intent)
+        }
+
+        // Pertemuan 12 — Latihan 2: tombol untuk membuka layar Fitur Perangkat
+        btnFiturPerangkat.setOnClickListener {
+            val intent = Intent(this, DeviceActivity::class.java)
             startActivity(intent)
         }
 
